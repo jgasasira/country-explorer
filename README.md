@@ -8,7 +8,7 @@ A responsive web application that helps travelers, students, and researchers exp
 * **Web Server 02 (`7272-web-02`):** `http://18.175.237.53`
 
 ## Demo Video
-* **Video Walkthrough (< 2 minutes):** [Watch Demo Video](https://youtu.be/acNwiDDFj6U)
+* **Video Walkthrough :** [Watch Demo Video](https://youtu.be/acNwiDDFj6U)
 
 ## Features
 * **Live Destination Search:** Queries the Open-Meteo Geocoding API as you type to return up to 100 matching cities/locations worldwide.
