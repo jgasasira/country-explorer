@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Travel & Country Explorer</title>
+    <link rel="stylesheet" href="style.css" /> 
+</head>
+<body>
+    <header>
+        <h1>Travel & Country Explorer</h1>
+        <p>Explore destinations worldwide by name, region, timezone, population and elevation</p>
+    </header>
+
+    <main>
+        <section class="controls">
+            <input
+              type="text"
+              id="searchInput"
+              placeholder="Search by city or country..."
+              aria-label="Search countries"
+            />
+            <select id="regionFilter" aria-label="Filter by region">
+                <option value="all">All Regions</option>
+                <option value="Africa">Africa</option>
+                <option value="Americas">Americas</option>
+                <option value="Asia">Asia</option>
+                <option value="Europe">Europe</option>
+                <option value="Oceania">Oceania</option>
+            </select>
+            <select id="sortSelect" aria-label="Sort countries">
+                <option value="name-asc">Sort: Name (A-Z)</option>
+                <option value="pop-desc">Sort: Population (High - Low)</option>
+                <option value="pop-asc">Sort: Population (Low - High)</option>
+            </select>
+        </section>
+
+        <div id="statusMessage" class="status-message"></div>
+
+        <section id="countryGrid" class="country-grid"></section>
+    </main>
+
+    <footer>
+        <p>Data provided by <a href="https://open-meteo.com/en/docs/geocoding-api" target="_blank">Open-Meteo Geocoding API</a></p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
